@@ -1,4 +1,4 @@
 ## Getting Started
-### • [Home](home)
-### • [Install](install)
-### • [USB Udev Rules](install)
+* [Home](home)
+* [Install](install)
+* [USB udev rules](USB-udev-rules)
