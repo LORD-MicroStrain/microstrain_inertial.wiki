@@ -1,9 +1,9 @@
 The `microstrain_inertial` package contains the following ROS packages:
 
-* [`microstrain_inertial_driver`](https://github.com/LORD-MicroStrain/microstrain_inertial/microstrain_inertial_driver) -- ROS node that will communicate with the devices
-* [`microstrain_inertial_msgs`](https://github.com/LORD-MicroStrain/microstrain_inertial/microstrain_inertial_msgs) -- Collection of messages produced by the `microstrain_inertial_driver` node
-* [`microstrain_inretial_examples`](https://github.com/LORD-MicroStrain/microstrain_inertial/microstrain_inertial_examples) -- Collection of examples that show how to interact with the `microstrain_inertial_driver` node.
-* [`microstrain_inertial_rqt`](https://github.com/LORD-MicroStrain/microstrain_inertial/microstrain_inertial_rqt) -- Collection of RQT plugins to view the status of inertial devices when running the `microstrain_inertial_driver`
+* [`microstrain_inertial_driver`](https://github.com/LORD-MicroStrain/microstrain_inertial/tree/ros2/microstrain_inertial_driver) -- ROS node that will communicate with the devices
+* [`microstrain_inertial_msgs`](https://github.com/LORD-MicroStrain/microstrain_inertial/tree/ros2/microstrain_inertial_msgs) -- Collection of messages produced by the `microstrain_inertial_driver` node
+* [`microstrain_inretial_examples`](https://github.com/LORD-MicroStrain/microstrain_inertial/tree/ros2/microstrain_inertial_examples) -- Collection of examples that show how to interact with the `microstrain_inertial_driver` node.
+* [`microstrain_inertial_rqt`](https://github.com/LORD-MicroStrain/microstrain_inertial/tree/ros2/microstrain_inertial_rqt) -- Collection of RQT plugins to view the status of inertial devices when running the `microstrain_inertial_driver`
 
 ### Supported Devices
 
