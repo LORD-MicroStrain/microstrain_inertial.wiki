@@ -5,3 +5,4 @@
 * [Run instructions](Run-instructions)
 ## Usage
 * [Configuration](configuration)
+* [Publishers](publishers)
