@@ -1,5 +1,5 @@
 # Getting Started
-* [Home](home)
+### • [Home](home)
 * [Install](home)
 
 # Usage
