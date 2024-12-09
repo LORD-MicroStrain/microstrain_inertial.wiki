@@ -13,7 +13,7 @@
 ## Advanced
 * [Transforms](transforms)
 * [Relative position configuration](Relative-position-configuration)
-* [ENU/NED frames(ENU-NED-frames)
+* [ENU/NED frames](ENU-NED-frames)
 
 ## Examples
 * [Navigate using a 3DM-GQ7 and Nav2](Nav2-Using-a-MicroStrain-3DM‐GQ7‐GNSS‐INS)
