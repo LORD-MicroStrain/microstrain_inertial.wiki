@@ -58,7 +58,7 @@ In this mode, the driver will publish the following transforms:
   * **earth_frame_id -> map_frame_id**
     * **Description**:
       * This transform will be the location of the local tangent plane in ECEF.
-      * This transform requires that the user has also configured relative position. See [Relative Position Configuration](microstrain_inertial_driver/relative_position_configuration) for more information on how to do that.
+      * This transform requires that the user has also configured relative position. See [Relative Position Configuration](relative-position-configuration) for more information on how to do that.
   * **map_frame_id -> target_frame_id**
     * **Description**:
       * This transform will be the location of `target_frame_id` with respect to the local tangent plane.
