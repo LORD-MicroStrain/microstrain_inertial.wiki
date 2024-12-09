@@ -1,12 +1,3 @@
-# Nav2 Using a MicroStrain 3DM-GQ7-GNSS-INS
-
--   [Overview](#overview)
--   [What is a GQ7](#what-is-a-gq7)
--   [Requirements](#requirements)
--   [Coordinate Frames](#coordinate-frames)
--   [Tutorial Steps](#tutorial-steps)
--   [Conclusion](#conclusion)
-
 <img alt="Autonomous operation of Clearpath Jackal robot using Nav2 and a
 GQ7" src="https://github.com/user-attachments/assets/22e46f61-149d-41d4-8e45-3c1c71ebcb6d" width="50%">
 
