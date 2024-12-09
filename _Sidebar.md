@@ -1,4 +1,6 @@
 # Getting Started
+* [Home](home)
+* [Install](home)
 
 ## [Home](home)
 
