@@ -88,7 +88,7 @@ Publishers
 See below for a mapping between the ROS topics and messages to the MIP
 messages that populate them
 
-### Standard ROS Messages {#standard_ros_messages}
+### Standard ROS Messages
 
 The following topics contain standard ROS messages often used by other
 nodes. Sensor data is often massaged or converted to be fit into what
