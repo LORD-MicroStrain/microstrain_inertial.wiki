@@ -9,15 +9,15 @@ nodes. Sensor data is often massaged or converted to be fit into what
 the ROS standards dictate.
 
 * **/imu/data_raw** [sensor_msgs/Imu](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/Imu.html)
-    * `angular_velocity` -> -> [Scaled Gyro(0x80,0x05)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/0x80/data/0x05.htm)
-    * `linear_acceleration` -> -> [Scaled Accel (0x80,0x04)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/0x80/data/0x04.htm)
+    * `angular_velocity` -> [Scaled Gyro(0x80,0x05)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/0x80/data/0x05.htm)
+    * `linear_acceleration` -> [Scaled Accel (0x80,0x04)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/0x80/data/0x04.htm)
         * The x,y,z values are reported by the device in Gs, but are converted to m/s^2 for ROS.
 
 * **/imu/data** [sensor_msgs/Imu](http://docs.ros.org/en/melodic/api/sensor_msgs/html/msg/Imu.html)
-    * `orientation` -> -> [Complementary Filter Quaternion (0x80, 0x0A)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/sensor_data/data/mip_field_sensor_comp_quaternion.htm)
-    * `angular_velocity` -> -> [Delta Theta (0x80, 0x07)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/sensor_data/data/mip_field_sensor_delta_theta.htm)
+    * `orientation` -> [Complementary Filter Quaternion (0x80, 0x0A)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/sensor_data/data/mip_field_sensor_comp_quaternion.htm)
+    * `angular_velocity` -> [Delta Theta (0x80, 0x07)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/sensor_data/data/mip_field_sensor_delta_theta.htm)
         * This measurement is the delta theta, so it is divided by the time since it was last sampled to get angular velocity
-    * `linear_acceleration` -> -> [Delta Velocity(0x80, 0x08)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/sensor_data/data/mip_field_sensor_delta_velocity.htm)
+    * `linear_acceleration` -> [Delta Velocity(0x80, 0x08)](https://files.microstrain.com/GQ7+User+Manual/external_content/dcp/Data/sensor_data/data/mip_field_sensor_delta_velocity.htm)
         * The x,y,z values reported by the device are in Gs, but are converted to m/s^2 for ROS.
         * This measurement is the delta velocity, so it is divided by the time since it was last sampled to get linear acceleration.
 
