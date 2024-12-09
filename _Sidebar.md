@@ -6,3 +6,4 @@
 ## Usage
 * [Configuration](configuration)
 * [Publishers](publishers)
+* [Subscribers](subscribers)
