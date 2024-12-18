@@ -9,7 +9,7 @@ This tutorial shows how to set up a [3DM-CV7-INS](https://microstrain.com/inerti
 What is a CV7-INS/GV7-INS
 =========================
 
-The [3DM-CV7-INS](https://microstrain.com/inertial-sensors/3dm-cv7-ins) (or CV7-INS) is an embeddaable tactical grade inertial navigation system with external position and velocity inputs. The sensor hosts an advanced Extended Kalman Filter that can fuse internal sensor data with external aiding data to provide a robust navigation solution.
+The [3DM-CV7-INS](https://microstrain.com/inertial-sensors/3dm-cv7-ins) (or CV7-INS) is an embeddable tactical grade inertial navigation system with external position and velocity inputs. The sensor hosts an advanced Extended Kalman Filter that can fuse internal sensor data with external aiding data to provide a robust navigation solution.
 
 The [3DM-GV7-INS](https://www.microstrain.com/inertial-sensors/3dm-gv7-ins) (or GV7-INS) is a ruggedized version of the CV7-INS containing the exact same sensor fusion capabilities in an IP68 package.
 
