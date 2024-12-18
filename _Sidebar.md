@@ -17,6 +17,7 @@
 
 ## Tutorials
 * [Navigate using a 3DM-GQ7 and Nav2](Nav2-Using-a-MicroStrain-3DM‐GQ7‐GNSS‐INS)
+* [3DM-CV7-INS/3DM-GV7-INS with Ublox F9P](3DM‐CV7‐INS-or-3DM‐GV7‐INS-with-Ublox-F9P)
 
 ## More Resources
 * [Getting started with GQ7](https://files.microstrain.com/GQ7+User+Manual/user_manual_content/getting_started/Getting%20Started.htm)
