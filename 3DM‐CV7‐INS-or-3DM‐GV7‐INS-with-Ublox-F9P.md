@@ -90,7 +90,7 @@ For the purposes of this tutorial, we have created a simple "robot" in [cv7_ins_
 
 <img src="https://github.com/user-attachments/assets/3416fe16-4145-4e3e-9955-a5ee42427b84" alt="Example robot with CV7-INS and F9P antenna" width="250px" />
 
-The antenna in this example is mounted 20 centimeters directly to the right of the CV7-INS. If your devices are not mounted like that, you should copy [cv7_ins_ublox_f9p.urdf.xacro](https://github.com/microstrain-robotics/microstrain-ros-examples/blob/master/microstrain_ros_examples/urdf/cv7_ins_ublox_f9p.urdf.xacro) to a new file called `my_robot.urdf.xacro` and make any modifications needed. We will discuss how to use this file in future steps.
+The antenna in this example is mounted 20 centimeters directly to the right of the CV7-INS. If your devices are mounted in a different configuration, you should copy [cv7_ins_ublox_f9p.urdf.xacro](https://github.com/microstrain-robotics/microstrain-ros-examples/blob/master/microstrain_ros_examples/urdf/cv7_ins_ublox_f9p.urdf.xacro) to a new file called `my_robot.urdf.xacro` and make any modifications needed. We will discuss how to use this file in future steps.
 
 1- Modify Parameters
 --------------------
