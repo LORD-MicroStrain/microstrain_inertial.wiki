@@ -95,7 +95,7 @@ The antenna in this example is mounted 20 centimeters directly to the right of t
 1- Modify Parameters
 --------------------
 
-The parameters for this demo can be found in [cv7_ins_ublox_f9p.yml](https://github.com/microstrain-robotics/microstrain-ros-examples/blob/master/microstrain_ros_examples/config/cv7_ins_ublox_f9p.yml). Most of the parameters can probably be left alone, but users may want to tweak some. In order to do this, copy the previously mentioned file to a new file called `my_params.yml` and make any modifications needed. We will disuss how to use this file in future steps.
+The parameters for this demo can be found in [cv7_ins_ublox_f9p.yml](https://github.com/microstrain-robotics/microstrain-ros-examples/blob/master/microstrain_ros_examples/config/cv7_ins_ublox_f9p.yml). Most of the parameters can be left in the default configuration, but users may want to tweak some. In order to do this, copy the previously mentioned file to a new file called `my_params.yml` and make any modifications needed. We will discuss how to use this file in future steps.
 
 > [!NOTE]
 > The following subsections are entirely optional. If you just want to get things up and running, skip to step 2
