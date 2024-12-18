@@ -26,13 +26,22 @@ Install required packages
 -------------------------
 
 It is assumed ROS2 and dependent packages are installed or built
-locally. Additionally you will have to install the
+locally. Additionally you will have to download and build the
 `microstrain_ros_examples` package:
 
-> ``` {.bash}
-> source /opt/ros/<ros2-distro>/setup.bash
-> sudo apt install ros-$ROS_DISTRO-microstrain-ros-examples
-> ```
+``` {.bash}
+# Make the workspace that we will build the package in (if you already have one you can skip this step)
+mkdir -p ~/microstrain_colcon_ws/src
+
+# Clone the repo into the workspace
+cd ~/microstrain_colcon_ws/src
+git clone https://github.com/microstrain-robotics/microstrain-ros-examples.git
+
+# Install dependencies and build the package
+source /opt/ros/$ROS_DISTRO/setup.bash
+rosdep install --from-paths . -iry
+colcon build
+```
 
 Test location
 -------------
@@ -123,6 +132,7 @@ filter_auto_heading_alignment_selector : 4  # This will configure the device to 
 With the CV7-INS/GV7-INS and F9P plugged into your computer, change `ublox_f9p_port` to the port that the F9P is connected on, and run the following command to start the example.
 
 ``` {.bash}
+source ~/microstrain_colcon_ws/install/setup.bash
 ros2 launch microstrain_ros_examples cv7_ins_ublox_f9p_launch.py ublox_f9p_port:=/dev/ttyACM1
 ```
 
