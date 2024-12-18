@@ -161,3 +161,24 @@ If you want to provide RTK corrections to the ublox F9P, you have internet acces
 ```
 ntrip:=true ntrip_host:=my.ntrip.host ntrip_port:=2101 ntrip_mountpoint:=VRS_RTCM3 ntrip_username:=myuser ntrip_password:=mypass
 ```
+
+Conclusion
+==========
+
+This tutorial discussed how to use a
+[3DM-CV7-INS](https://microstrain.com/inertial-sensors/3dm-cv7-ins) or
+[3DM-GV7-INS](https://www.microstrain.com/inertial-sensors/3dm-gv7-ins)
+with GPS data from a [SparkFun ZED-F9P](https://www.sparkfun.com/products/15136)
+in order to provide a global navigation solution.
+
+This tutorial should be a good starting point for users who wish to use
+a [3DM-CV7-INS](https://microstrain.com/inertial-sensors/3dm-cv7-ins) or
+[3DM-GV7-INS](https://www.microstrain.com/inertial-sensors/3dm-gv7-ins) to
+provide a global navigation solution.
+
+For further support on the `microstrain_inertial_driver`, you can open
+an issue on
+[GitHub](https://github.com/LORD-MicroStrain/microstrain_inertial/issues).
+For support on the CV7-INS or GV7-INS itself, you can open a ticket on the [MicroStrain
+Support
+Portal](https://sensor.support.microstrain.com/servicedesk/customer/portals).
