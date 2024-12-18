@@ -1,7 +1,7 @@
 Overview
 ========
 
-This tutorial shows how to set up a [3DM-CV7-INS](https://microstrain.com/inertial-sensors/3dm-cv7-ins) or [3DM-Gv7-INS](https://www.microstrain.com/inertial-sensors/3dm-gv7-ins) to provide a global odometry solution in ROS 2. In this example, we will provide the sensor with GPS data from a [SparkFun ZED-F9P](https://www.sparkfun.com/products/15136).
+This tutorial shows how to set up a [3DM-CV7-INS](https://microstrain.com/inertial-sensors/3dm-cv7-ins) or [3DM-GV7-INS](https://www.microstrain.com/inertial-sensors/3dm-gv7-ins) to provide a global odometry solution in ROS 2. In this example, we will provide the sensor with GPS data from a [SparkFun ZED-F9P](https://www.sparkfun.com/products/15136).
 
 > [!TIP]
 > The code for this example can be found in the [`microstrain_ros_examples`](https://github.com/microstrain-robotics/microstrain-ros-examples/tree/master/microstrain_ros_examples) package
