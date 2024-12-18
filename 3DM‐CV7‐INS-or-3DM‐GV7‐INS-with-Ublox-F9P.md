@@ -53,8 +53,7 @@ outside with a clear view of the sky.
 RTK corrections (optional)
 --------------------------
 
-If you want RTK level precision, you will need to either have a
-[3DM-RTK](https://www.microstrain.com/inertial-sensors/3dm-rtk), or
+If you want RTK level precision, you will need to have
 internet access from your robot and a subscription to an NTRIP
 network.
 
