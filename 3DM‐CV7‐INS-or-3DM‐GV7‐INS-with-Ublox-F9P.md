@@ -135,7 +135,7 @@ source ~/microstrain_colcon_ws/install/setup.bash
 ros2 launch microstrain_ros_examples cv7_ins_ublox_f9p_launch.py ublox_f9p_port:=/dev/ttyACM1
 ```
 
-Once the example is up and running, you will notice that rviz still displays an error assuming that you haven't changed any parameters. This is because the heading has not yet initialized.
+Once the example is up and running, you will notice that rviz still displays an error assuming that it can't find a transform between `map` and `base_link`. This is because the heading has not yet initialized.
 
 In order to initialize heading, drive your vehicle straight forward, and after some time, you should see the following logs
 
