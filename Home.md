@@ -8,10 +8,10 @@ The `microstrain_inertial` package contains the following ROS packages:
 ### Supported Devices
 
 [3DM-GQ7](https://www.microstrain.com/inertial-sensors/3dm-gq7),
-[3DM-CV7](https://www.microstrain.com/inertial-sensors/3dmcv7-ahrs),
 [3DM-CV7-INS](https://microstrain.com/inertial-sensors/3dm-cv7-ins),
-[3DM-Gv7-INS](https://www.microstrain.com/inertial-sensors/3dm-gv7-ins),
-[3DM-GV7](https://www.microstrain.com/inertial-sensors/3DM-GV7-AHRS),
+[3DM-GV7-INS](https://www.microstrain.com/inertial-sensors/3dm-gv7-ins),
+[3DM-CV7-AHRS](https://www.microstrain.com/inertial-sensors/3dmcv7-ahrs),
+[3DM-GV7-AHRS](https://www.microstrain.com/inertial-sensors/3DM-GV7-AHRS),
 [3DM-GX5-45](https://www.microstrain.com/inertial-sensors/3dm-gx5-45),
 [3DM-GX5-25](https://www.microstrain.com/inertial-sensors/3dm-gx5-25),
 [3DM-GX5-15](https://www.microstrain.com/inertial-sensors/3dm-gx5-15)
